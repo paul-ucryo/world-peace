@@ -58,7 +58,7 @@ Run this trace on any problem that persists while everyone says they want it gon
 | on_cut | What breaks if it stops? |
 | predict | Where does it go under pressure? |
 
-Run on the 401(k), it gives this. An unpaid cost becomes profit, then share price, then a balance. The auditor sees statements, the index sees a market value, the saver sees a number. Whoever bore the cost is a worker, a town or a river. Cut it, and thousands of retirements fall. Press on it, and the cost moves to a contractor or another country while the earnings stay.
+Run on the 401(k), it gives this. An unpaid cost becomes profit, then share price, then a balance. The auditor sees statements, the index sees a market value, the saver sees a number. Whoever bore the cost is a worker, a town, a culture of people looking for freedom from oppression. Cut it, and thousands of retirements fall. Press on it, and the cost moves to a contractor or another country while the earnings stay.
 
 Start with your own step. What do I supply, what does it get me, and what am I able not to look at?
 
