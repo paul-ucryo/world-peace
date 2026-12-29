@@ -10,6 +10,8 @@ A corrupt system protects itself, whether or not anyone likes it. It does not ne
 
 We tend to treat problems as though they want to be solved. But that ignores that people may want a solution without being willing to absorb or understand the cost of the change.
 
+The upside is that the American dream and freedom is only achievable when you get rid of the racket. The only coherent solution is remove the deception and face the whole thing at once honestly. The only way anyone lives in peace is when we realize we have to do it together. Because the bosses are only ever aligned when they are fighting us. The struggle is eternal. If you struggle together, you build something. And things aren't built by bosses. Avoiding honesty and construction is why they do what they do.
+
 ## The System
 
 Cancer is not a metaphor here. It is the same kind of system. A tumor is the body's own cells running the body's own programs for growth and repair. Healthy tissue builds its blood supply, each cell answering correctly the signals that reach it. Its cell lines compete with each other, and all of them gain when the immune system is suppressed. Block one pathway and it grows through another. The host wastes while it grows.
