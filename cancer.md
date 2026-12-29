@@ -1,80 +1,44 @@
 # The Economy as Tumor
 
-## Claim
+Something is eating our humanity, and we are feeding it.
 
-A corrupt system protects itself, whether or not anyone likes it.
+It is a cancer: a system made of us, growing on what it takes from us, and defended by us. It reaches most of us in the cleanest form there is, a retirement balance going up. The 401(k) launders it through the American dream.
 
-It does not need defenders who believe in it. It needs people whose lives run through it, and they have reason to protect those lives from where they are. Every change threatens a life someone built honestly.
+No one helped the people of Iraq. A shell company in Delaware does nothing for the people of Equatorial Guinea whose oil wealth it hides, and it gives the people of Delaware a filing fee. Cubans sit in the dark because a bigger racket wants the island as its own offshore turf. In Gaza, in Iran, in Afghanistan, the people under the bombs and the sanctions are never the people the stated reasons are about. Animals are raised by the billion in conditions that no one who eats them is asked to see. These are not separate failures. They are one disease.
 
-So the system will react against reform. That reaction is not a sign the reform is wrong, and it is not a conspiracy. It is what a settled system does. No fix is stable without understanding that.
+A corrupt system protects itself, whether or not anyone likes it. It does not need defenders who believe in it. It needs people whose lives run through it, and they have reason to protect those lives from where they are. Every change threatens a life someone built honestly. So the system reacts against reform, and no fix is stable without understanding that.
 
-We treat this as a problem people want solved. People do want it solved. They do not want what the change looks like.
+We tend to treat problems as though they want to be solved. But that ignores that people may want a solution without being willing to absorb or understand the cost of the change.
 
-The aim is to see why it holds, without judging the parts beyond what has to change to regain function.
+## The System
 
-## The Model
+Cancer is not a metaphor here. It is the same kind of system. A tumor is the body's own cells running the body's own programs for growth and repair. Healthy tissue builds its blood supply, each cell answering correctly the signals that reach it. Its cell lines compete with each other, and all of them gain when the immune system is suppressed. Block one pathway and it grows through another. The host wastes while it grows.
 
-Cancer is not a metaphor here. It is the same kind of system.
+The tumor is billionaires as a class. Not any person in it: remove one and the position refills. The class is where routed resources pile up and where the routing gets shaped. The blood supply is the circuit the rest of us build and maintain. The competing cell lines are rackets and their bosses. The immune system is rules and inspection: law, courts, ownership records, borders that cannot be changed by force. The behavior is cancerous; people are not.
 
-A tumor is not a foreign body. It is the body's own cells running the body's own programs for growth and repair. Healthy tissue builds its blood supply, each cell answering correctly the signals that reach it. It displays the markers that tell the immune system not to inspect. Block one pathway and it grows through another. The host wastes while it grows.
+One act moves through all of it. A thing gets separated from where it came from, so the next person can take it without looking. That is laundering, and it is done to money, to reasons, to law and to responsibility alike.
 
-In those terms:
+Done to money, it looks like this. One person takes it dirty. The next books it as revenue. The next audits the statements. The next adds the company to an index because of its size. The next buys the index. At the end, thousands of people see a 401(k) balance go up, and it looks entirely clean. Nobody in that chain lacks information. Each one is simply not looking at where they stand in relation to what they do.
 
-- **The tumor:** billionaires as a class. Not any person in it. The class is the mass where routed resources pile up, and from which the routing gets shaped.
-- **The blood supply:** the circuit the rest of the body builds and maintains for it.
-- **What spreads:** a behavior. Take the gain here; let the cost land where you are not looking.
-- **Why it spreads:** it is rewarded locally, every time.
-- **What it costs:** the whole that every part depends on.
-- **Why it holds:** every part that feeds it gets something back.
+Done to reasons, it is bad faith: an argument whose job is to cover a decision that would cost too much stated plainly. Iraq was sold as a rescue. The weapons did not exist. The reason moved from weapons to terrorism links to democracy, and the decision stayed. Hundreds of thousands of Iraqis died, the contracts were paid, and no senior official was prosecuted. Some people knew they were lying and some believed it. It does not matter who. Bad faith shows from outside: the reason is not applied where it would cost, refuting it changes nothing, and the decision comes before the case. The security reason given for Cuba is not applied to Russia.
 
-Remove one person from the class and the position refills. The behavior is cancerous; people are not.
+Done to law, it is Guantánamo. The prison was put on a base in Cuba so that American courts would not reach it. A president ordered it closed on his second day in office. Congress blocked the transfers, and every party to it had its own reason to keep it open. It is in its twenty-fifth year.
 
-"Stable" means it holds against intervention. It does not mean it stops growing.
+Done to responsibility, it is why accountability gets absorbed. After 2008 almost no senior bank executive was charged, and the penalties fell on shareholders. Enron's executives went to prison, and then the system adapted: prosecutors turned to deferred prosecution, and the Supreme Court narrowed the fraud statute. A 2021 law required companies to report their owners; by August 2026 U.S. companies were permanently exempt. Each cut was followed by a new route.
 
-## Laundering
+The Epstein case is where the system's incoherence cannot be hidden. Epstein was not one man with secrets. He was a central node in the distributed network: a place where finance, politics, law, science and royalty connected, and where money and favors moved between them. A node like that cannot be inspected without inspecting everything joined to it. So the corruption protects itself, in plain view. In 2008 prosecutors gave him a deal that shielded unnamed co-conspirators. Banks kept his accounts for years afterward and later paid hundreds of millions to settle. A president campaigned on releasing the files, then played them down. Congress passed a law, and then a second one over his veto, and millions of pages came out late and redacted. Each move makes sense from where that actor stands. Together they make no sense at all, and everyone can see it. A name in those files proves nothing by itself. The response is the evidence. This is what a racket looks like when it has to protect itself in the open.
 
-Laundering is how the behavior moves through people. It is more than cleaning money. Each step separates a resource from how it was obtained, until someone can accept it without having to know.
+None of this is centrally run. Organized crime is not well organized. It is a distributed system of rackets jockeying for control of flows: oil, contracts, licences, land. At the scale of states it works the same way, and corruption removes corruption in order to take it over. In Venezuela the United States seized Nicolás Maduro on narco-terrorism charges, his own vice president took power, and Washington took control of the oil. The structure stayed. The patron changed. In Cuba the government still stands while the island's trade is rerouted through U.S. hands. In Ukraine, Russia's influence ran through gas intermediaries, oligarch media and allied politicians, while stolen Ukrainian money was laundered through American real estate. When those quiet channels were cut, force replaced them. In Afghanistan, twenty years and more than two trillion dollars passed through contractors, and then the country was handed back.
 
-One person takes it dirty. The next books it as revenue. The next audits the statements. The next adds the company to an index because of its size. The next buys the index. At the end, thousands of people see a 401(k) balance go up, and it looks entirely clean.
+The bosses fight each other, but they share one interest. Rules and inspection are barriers to all of them, and each violation lowers the cost of the next one, for everyone. No agreement is needed. Taiwan is territory to be controlled, protected by the same rules the other cases have weakened. If this account is right, that protection erodes as the rules do, whatever the stated policy says.
 
-This is not ignorance. The information is often available. It is not looking at where you stand in relation to what you do. A person can know how a thing is made and never look at themselves as the one holding it.
-
-The system does not need anyone to agree to the harm. It only needs each part not to look past its own step.
-
-## How We Supply It
-
-- We buy what is convenient and do not look at how it was made.
-- We put savings where the returns are and do not look at what produces them.
-- We take the job offered and handle our piece of it.
-- We decline the sacrifices that changing it would take.
-
-A few design the flows. Many live by them. Both supply it.
-
-## Why It Defends Itself
+## Why It Holds
 
 The body does not attack a tumor, because the tumor is made of the body.
 
-The same is true here. The retirement account, the job, the home value and the city budget all run through the circuit. Ownership is concentrated, so most of the gain goes to the largest owners. But thousands of savers each receive a little, and that little is their retirement.
+Go back to the 401(k). Ownership is concentrated, so most of the gain goes to the largest owners. But thousands of savers each receive a little, and that little is their retirement. The job, the home value and the city budget run through the same circuit. When reform cuts the flow, the people who feel it first are not the class at the top. They are people who did nothing dishonest. They will defend what they built, and from where they are, they are right to.
 
-So when reform cuts the flow, the people who feel it first are not the class at the top. They are people who did nothing dishonest. They will defend what they built, and from where they are, they are right to.
-
-This is why the reaction comes from supporters of reform too. Wanting it fixed is not the same as accepting the fix.
-
-## Why It Looks Healthy
-
-- The local evidence is true: the deal closed, the job paid, the fund went up.
-- Structures, sign-offs and divided knowledge carry money to the same place lawfully.
-- Harm arrives far from the benefit, or slowly enough to pass as normal.
-- Coping covers the damage, until it can't.
-
-## Why Accountability Gets Absorbed
-
-The distance that spreads participation spreads responsibility. Each case below is the system rerouting after a cut.
-
-- **Prosecution.** In *The Chickenshit Club*, Jesse Eisinger shows prosecutors, firms and courts each answering to their own risks. After the 2008 crisis almost no senior bank executive was charged. Penalties fell on companies and their shareholders.
-- **Enron.** Executives went to prison, and then the system adapted. After Arthur Andersen's indictment destroyed the firm, prosecutors turned to deferred prosecution agreements. In 2010 the Supreme Court, ruling on Jeffrey Skilling's own appeal, limited honest-services fraud to bribery and kickbacks.
-- **Kleptocracy.** In *American Kleptocracy*, Casey Michel shows states, agents, lawyers and sellers each gaining from not asking whose money it is.
-- **Ownership secrecy.** A law enacted in January 2021 required companies to report their owners. The exemption for U.S. companies began as an interim measure in March 2025 and became permanent in August 2026.
+That is also why it looks healthy. The local evidence is true: the deal closed, the job paid, the fund went up. The harm arrives far away, or slowly enough to pass as normal, and coping covers the damage until it can't. And it is why the reaction comes from supporters of reform too. Wanting it fixed is not the same as accepting the fix.
 
 ## How to Look
 
@@ -85,6 +49,7 @@ Run this trace on any problem that persists while everyone says they want it gon
 | flow | Where do resources move? |
 | design | Who shapes the path? |
 | launder | Where do knowledge and origin get separated? |
+| cover | What reasons are given, and are they applied where they would cost? |
 | comfort | What is each part able not to look at? |
 | supplies | Who feeds it, including us? |
 | serves | What does each supplier get? |
@@ -93,18 +58,7 @@ Run this trace on any problem that persists while everyone says they want it gon
 | on_cut | What breaks if it stops? |
 | predict | Where does it go under pressure? |
 
-**Example: a cost a company avoided paying ends up in a 401(k).**
-
-- **flow:** an unpaid cost becomes profit, then share price, then retirement balances.
-- **design:** the executives and advisers who structure it, and index rules that select by size alone.
-- **launder:** at the earnings report, where how the money was made becomes a number, and at the index, which buys by size and asks nothing else.
-- **comfort:** the auditor sees statements, the index provider a market value, the fund manager an index, the saver a balance.
-- **supplies:** everyone enrolled in the fund, most of them by default.
-- **serves:** a retirement for savers, fees for managers, and the largest share of the gain for the largest owners.
-- **cost:** whoever bore the unpaid cost: workers, a town, a river.
-- **defends:** savers, pension funds and the people who manage them, protecting retirements they earned.
-- **on_cut:** the share price falls, and thousands of retirement balances fall with it.
-- **predict:** the cost moves to a contractor, a subsidiary or another country, and the earnings stay.
+Run on the 401(k), it gives this. An unpaid cost becomes profit, then share price, then a balance. The auditor sees statements, the index sees a market value, the saver sees a number. Whoever bore the cost is a worker, a town or a river. Cut it, and thousands of retirements fall. Press on it, and the cost moves to a contractor or another country while the earnings stay.
 
 Start with your own step. What do I supply, what does it get me, and what am I able not to look at?
 
@@ -112,26 +66,14 @@ Start with your own step. What do I supply, what does it get me, and what am I a
 
 What oncology learned applies.
 
-- **Expect the reaction and plan for it.** Name who will be hurt by the change before making it.
+- **Protect inspection first.** Rules and records are the immune system, and every racket gains when they weaken.
+- **Expect the reaction and plan for it.** Name who will be hurt before making the change.
 - **Supply the need another way before cutting the old flow.** A retirement has to come from somewhere.
-- **Do not lead with maximum force.** It selects for whatever resists. Contain and manage.
-- **Restore inspection.** Some of the most effective recent cancer treatments do not attack the tumor. They remove the signal that tells the body not to look. Make it safe to see and say one's own step.
+- **Do not lead with maximum force.** It selects for whatever resists.
+- **Make it safe to see and say one's own step.**
+- **Do not mistake a turf transfer for a cure.** Ask who holds the flow afterward, and whether anyone can inspect it.
 - **Expect rerouting.** Predict, check and revise.
-- **Change what impairs function.** Leave the rest of the judgment out.
 
 Accountability matters, but punishment is not the aim.
 
-## What Would Show This Is Wrong
-
-- A reform cuts the flow and no one who lives by it resists.
-- A cut holds and nothing reroutes.
-- Behavior changes once people can see, with nothing replacing what the flow gave them.
-- The cost line cannot be filled in with evidence. The same economy has coincided with longer lives and less global poverty, so harm to the whole has to be shown case by case, not assumed.
-
-## Where the Model Stops
-
-Cells cannot look at where they stand. People can. That is the only reason this is a strategy and not a prognosis.
-
-## Open Question
-
-How do we change a system honestly, when every change threatens a life someone built honestly inside it?
+Cells cannot look at where they stand. People can. That is the only reason this is a strategy and not a prognosis. The question it leaves is how to change a system honestly, when every change threatens a life someone built honestly inside it.
